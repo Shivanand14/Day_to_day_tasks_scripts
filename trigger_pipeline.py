@@ -3,7 +3,7 @@
 #!/usr/bin/env python3
 import requests, os
 
-CI_API_ENDPOINT="https://ci.example.com/trigger"
+#CI_API_ENDPOINT="https://ci.example.com/trigger"
 API = os.getenv('CI_API_ENDPOINT')
 TOKEN = os.getenv('CI_TOKEN')
 
